@@ -33,7 +33,7 @@ containerd:
   user: false
 
 param:
-  TAILSCALE_VERSION: "1.104.7"
+  TAILSCALE_VERSION: "1.106.4"
   GO_VERSION: "1.27.4"
 
 provision:
